@@ -1,5 +1,6 @@
 aws:
-  account_id: "148761683501"
+  # account_id: "148761683501" # FSR
+  account_id: "519372127358" # dotan
   region: "us-east-1"
 
 ecr:

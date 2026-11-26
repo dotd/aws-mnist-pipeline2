@@ -24,6 +24,9 @@ set -euo pipefail
 # Disable AWS CLI pager (prevents blocking on `less`)
 export AWS_PAGER=""
 
+ACCOUNT_NUMBER=$(aws sts get-caller-identity --query Account --output text)
+echo "AWS Account: ${ACCOUNT_NUMBER}"
+
 # =============================================================================
 # Configuration — loaded from YAML config file
 # =============================================================================
